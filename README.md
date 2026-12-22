@@ -62,3 +62,4 @@ Learn the Pattern editor before anything else. Set your tempo and time signature
 Air Music Tech Strike 2 is a product of Air Music Technology. Product names and trademarks belong to their respective owners. This page is an independent write-up and is not affiliated with or endorsed by the vendor.
 
 <!-- m:9ea68de4bf -->
+
